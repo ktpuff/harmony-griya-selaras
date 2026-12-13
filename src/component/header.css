@@ -1,7 +1,7 @@
-/* Mobile: normal solid navbar, no scroll effect */
-.navbar-header {
-  background-color: var(--cream);
-}
+/*scrolled to the default header */
+  .navbar-header.navbar-scrolled {
+    background-color: var(--cream);
+  }
 
 .navbar-header .nav-link {
   color: var(--white);
@@ -51,12 +51,7 @@
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 4px;
-  }
-
-  /*scrolled to the default header */
-  .navbar-header.navbar-scrolled {
-    background-color: var(--cream);
-  }
+  } 
 
   .navbar-header.navbar-scrolled .nav-link {
     color: var(--dark-green);
@@ -119,7 +114,7 @@
   }
 
   /* burger*/
-  .burger {
+.burger {
   position: relative;
   z-index: 1060;
   display: block;
@@ -127,8 +122,8 @@
   width: 36px;
   height: 26px;
   margin: 8px 10px 8px auto;
-  cursor: pointer;
-  color: var(--dark-green);
+  cursor: pointer; 
+  color: var(--cream);
 }
 
 .burger span {
@@ -150,4 +145,9 @@
 .burger.is-open span:nth-child(1) { top: 11.5px; transform: rotate(45deg); }
 .burger.is-open span:nth-child(2) { opacity: 0; }
 .burger.is-open span:nth-child(3) { top: 11.5px; transform: rotate(-45deg); }
+
+/*scrolled*/
+.burger.navbar-scrolled {
+   color: var(--dark-green);
+  }
 } 

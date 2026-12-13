@@ -103,14 +103,14 @@ function Header() {
               <img
                 className="header-logo"
                 width="60px"
-                src="images/logo.png"
+                src={scrolled ? "images/logo.png" : "images/logo5.png"}
                 alt="Logo"
                 onClick={() => setMenuOpen(false)}
                 aria-label="Toggle navigation"
               />
             </div>
             <div
-              className={`burger ms-auto ${menuOpen ? "is-open" : ""}`}
+              className={`burger ms-auto ${menuOpen ? "is-open" : ""} ${scrolled ? "navbar-scrolled" : ""}`}
               role="button"
               tabIndex={0}
               onClick={() => setMenuOpen((open) => !open)}
