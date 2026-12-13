@@ -46,25 +46,18 @@ function Header() {
           id="navbarNav"
         >
           {isMobile && (
-            <div className="container pt-4 px-4">
+            <div className="container pt-2">
               <div className="row justify-content-between">
                 <div className="col-4">
                   <img
                     className="header-logo"
-                    width="80px"
+                    width="60px"
                     src="images/logo5.png"
                     alt="Logo"
                     onClick={() => setMenuOpen(false)}
                     aria-label="Close mobile navigation"
                   />
-                </div>
-                <div className="col-4">
-                  <i
-                    className="bi bi-x-lg d-flex justify-content-end align-items-end display-2 text-cream"
-                    onClick={() => setMenuOpen(false)}
-                    aria-label="Close mobile navigation"
-                  ></i>
-                </div>
+                </div> 
               </div>
             </div>
           )}
@@ -109,19 +102,32 @@ function Header() {
             <div className="col">
               <img
                 className="header-logo"
-                width="50px"
+                width="60px"
                 src="images/logo.png"
                 alt="Logo"
                 onClick={() => setMenuOpen(false)}
                 aria-label="Toggle navigation"
               />
             </div>
-            <i
-              className="bi bi-list ms-auto display-1 text-dark-green"
+            <div
+              className={`burger ms-auto ${menuOpen ? "is-open" : ""}`}
+              role="button"
+              tabIndex={0}
               onClick={() => setMenuOpen((open) => !open)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  setMenuOpen((open) => !open);
+                }
+              }}
               aria-controls="navbarNav"
+              aria-expanded={menuOpen}
               aria-label="Toggle navigation"
-            ></i>
+            >
+              <span />
+              <span />
+              <span />
+            </div>
           </>
         )}
       </div>
