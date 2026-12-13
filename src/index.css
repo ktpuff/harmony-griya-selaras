@@ -3,6 +3,7 @@
   --text-h: #08060d;
   --white: #ffffff;
   --cream: #efe5d8;
+  --orange: #DDA15E;
   --dark-green: #283618;
 
   --serif: "Crimson Text", Georgia, serif;
@@ -20,6 +21,9 @@
   background-color: var(--cream);
 }
 
+.bg-orange {
+  background-color: var(--orange);
+} 
 .text-cream {
   color: var(--cream);
 }
@@ -31,4 +35,12 @@
 .text-desc {
   font-size: clamp(14px, 13.14px + 0.238vw, 16px);
   font-family: var(--sans-serif);
+  white-space: pre-line;
+}
+
+.text-heading{
+  font-size: clamp(40px, 35.71px + 1.19vw, 50px);
+  font-weight: 500;
+  font-family: var(--serif);
+  margin-bottom: 20px;
 }

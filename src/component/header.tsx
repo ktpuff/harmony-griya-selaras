@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./header.css";
 import { useIsMobile } from "../utilities/utility";
+import { COLORED_HGS_LOGO_PATH, WHITE_HGS_LOGO_PATH } from "../utilities/constants";
 
 function Header() {
   const isMobile = useIsMobile();
@@ -52,12 +53,12 @@ function Header() {
                   <img
                     className="header-logo"
                     width="60px"
-                    src="images/logo5.png"
+                    src={WHITE_HGS_LOGO_PATH}
                     alt="Logo"
                     onClick={() => setMenuOpen(false)}
                     aria-label="Close mobile navigation"
                   />
-                </div> 
+                </div>
               </div>
             </div>
           )}
@@ -78,7 +79,9 @@ function Header() {
                   <a className="m-0" href="#">
                     <img
                       className="header-logo w-100"
-                      src={scrolled ? "images/logo.png" : "images/logo5.png"}
+                      src={
+                        scrolled ? COLORED_HGS_LOGO_PATH : WHITE_HGS_LOGO_PATH
+                      }
                       alt="Logo"
                     />
                   </a>
@@ -103,7 +106,7 @@ function Header() {
               <img
                 className="header-logo"
                 width="60px"
-                src={scrolled ? "images/logo.png" : "images/logo5.png"}
+                src={scrolled ? COLORED_HGS_LOGO_PATH : WHITE_HGS_LOGO_PATH}
                 alt="Logo"
                 onClick={() => setMenuOpen(false)}
                 aria-label="Toggle navigation"

@@ -1,16 +1,14 @@
-import { paragraph1 } from "../utilities/constants";
 import "./section-middle-paragraph.css";
 
-type SectionProps = {
-  title: string;
+type SectionProps = { 
   text: string;
 };
 
-function SectionMiddleParagraph({ title, text }: SectionProps) {
+function SectionMiddleParagraph({ text }: SectionProps) {
   return (
     <>
-      <div className="section container-fluid d-flex align-items-center">
-        <div className="section-body text-desc text-center">{text}</div>
+      <div className="section container-fluid d-flex align-items-center bg-cream">
+        <div className="section-body text-desc text-center text-dark-green">{text}</div>
       </div>
     </>
   );
