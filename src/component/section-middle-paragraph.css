@@ -1,0 +1,8 @@
+.section{
+  background-color: #EFE5D8;
+}
+
+.section-body {
+  padding: clamp(2rem, 8vw, 70px) clamp(1rem, 8vw, 380px);
+  font-family: var(--sans-serif);
+}
