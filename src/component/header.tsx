@@ -42,38 +42,36 @@ function Header() {
     >
       <div className="container-fluid">
         <div
-          className={`collapse navbar-collapse header-center ${
-            menuOpen ? "show" : ""
-          }`} // CHANGED
+          className={`collapse navbar-collapse header-center ${menuOpen ? "show" : ""}`}
           id="navbarNav"
         >
           {isMobile && (
-                <div className="container pt-4 px-4">
-            <div className="row justify-content-between">
-              <div className="col-4">
-                <img
-                      className="header-logo" width="100px"
-                      src="images/logo5.png"
-                      alt="Logo"
-                    />
-              </div>
-              <div className="col-4">
-                <button
-                  className="menu-close"
-                  type="button"
-                  onClick={() => setMenuOpen(false)}
-                  aria-label="Close navigation"
-                >
-                  &times;
-                </button>
+            <div className="container pt-4 px-4">
+              <div className="row justify-content-between">
+                <div className="col-4">
+                  <img
+                    className="header-logo"
+                    width="80px"
+                    src="images/logo5.png"
+                    alt="Logo"
+                    onClick={() => setMenuOpen(false)}
+                    aria-label="Close mobile navigation"
+                  />
+                </div>
+                <div className="col-4">
+                  <i
+                    className="bi bi-x-lg d-flex justify-content-end align-items-end display-2 text-cream"
+                    onClick={() => setMenuOpen(false)}
+                    aria-label="Close mobile navigation"
+                  ></i>
+                </div>
               </div>
             </div>
-          </div>
-              )} 
+          )}
           <div className="menu-wrap">
             <ul className="navbar-nav" onClick={() => setMenuOpen(false)}>
               <li className="nav-item header-item">
-                <a className="nav-link mt-2" href="#">
+                <a className="nav-link active mt-2" href="#">
                   SERVICES
                 </a>
               </li>
@@ -106,16 +104,26 @@ function Header() {
             </ul>
           </div>
         </div>
-        <button
-          className={`navbar-toggler ms-auto menu-toggle ${menuOpen ? "is-open" : ""}`}
-          type="button"
-          onClick={() => setMenuOpen((open) => !open)} // CHANGED
-          aria-controls="navbarNav"
-          aria-expanded={menuOpen} // CHANGED
-          aria-label="Toggle navigation"
-        >
-          <span className="navbar-toggler-icon"></span>
-        </button>
+        {isMobile && (
+          <>
+            <div className="col">
+              <img
+                className="header-logo"
+                width="50px"
+                src="images/logo.png"
+                alt="Logo"
+                onClick={() => setMenuOpen(false)}
+                aria-label="Toggle navigation"
+              />
+            </div>
+            <i
+              className="bi bi-list ms-auto display-1 text-dark-green"
+              onClick={() => setMenuOpen((open) => !open)}
+              aria-controls="navbarNav"
+              aria-label="Toggle navigation"
+            ></i>
+          </>
+        )}
       </div>
     </nav>
   );

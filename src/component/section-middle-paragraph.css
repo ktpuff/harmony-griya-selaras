@@ -1,5 +1,5 @@
-.section{
-  background-color: #EFE5D8;
+.section {
+  background-color: var(--cream);
 }
 
 .section-body {
