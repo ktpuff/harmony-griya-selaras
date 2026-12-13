@@ -10,7 +10,7 @@ function SectionMiddleParagraph({ title, text }: SectionProps) {
   return (
     <>
       <div className="section container-fluid d-flex align-items-center">
-        <div className="section-body text-center">{text}</div>
+        <div className="section-body text-desc text-center">{text}</div>
       </div>
     </>
   );

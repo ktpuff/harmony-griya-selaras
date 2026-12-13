@@ -3,6 +3,5 @@
 }
 
 .section-body {
-  padding: clamp(2rem, 8vw, 70px) clamp(1rem, 8vw, 380px);
-  font-family: var(--sans-serif);
+  padding: clamp(2rem, 8vw, 70px) clamp(32px, 31.8vw - 103px, 380px);
 }

@@ -10,6 +10,7 @@ function Carousel() {
     const carousel = new BsCarousel(ref.current, {
       interval: 5000,
       ride: "carousel",
+      pause: false,
     });
     return () => carousel.dispose();
   }, []);
@@ -43,6 +44,26 @@ function Carousel() {
           />
         </div>
       </div>
+
+      <button
+        className="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleSlidesOnly"
+        data-bs-slide="prev"
+      >
+        <span className="carousel-control-prev-icon" aria-hidden="true" />
+        <span className="visually-hidden">Previous</span>
+      </button>
+
+      <button
+        className="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleSlidesOnly"
+        data-bs-slide="next"
+      >
+        <span className="carousel-control-next-icon" aria-hidden="true" />
+        <span className="visually-hidden">Next</span>
+      </button>
     </div>
   );
 }

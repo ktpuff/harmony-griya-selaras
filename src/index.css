@@ -27,3 +27,8 @@
 .text-dark-green {
   color: var(--dark-green);
 }
+
+.text-desc {
+  font-size: clamp(14px, 13.14px + 0.238vw, 16px);
+  font-family: var(--sans-serif);
+}

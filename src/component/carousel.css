@@ -1,5 +1,47 @@
 .carousel-img{
-    max-height: 866px;
+  height: clamp(300px, 60vw, 866px);
   width: auto;
   max-width: 100%;  
+  object-fit: cover;        /* fill the box and crop, without stretching */
+  object-position: center;  /* which part stays visible */
+}
+
+.homepage-carousel .carousel-item {
+  position: relative;
+}
+
+.homepage-carousel .carousel-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;                              /* cover the whole slide */
+  background-color: rgba(0, 0, 0, 0.4);  /* dark layer, 40% */
+  pointer-events: none;                  /* clicks pass through */
+}
+
+.homepage-carousel .carousel-control-prev,
+.homepage-carousel .carousel-control-next {
+  width: 10%;
+}
+
+.homepage-carousel .carousel-control-prev {
+  justify-content: flex-start;  /* arrow stays at the left edge */
+  padding-left: 1rem;
+}
+
+.homepage-carousel .carousel-control-next {
+  justify-content: flex-end;    /* arrow stays at the right edge */
+  padding-right: 1rem;
+}
+
+@media (max-width: 575.98px) {
+  .homepage-carousel .carousel-item {
+    height: 300px;
+  }
+
+  .homepage-carousel .carousel-item .carousel-img {
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+  }
 }
