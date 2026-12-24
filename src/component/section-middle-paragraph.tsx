@@ -4,7 +4,7 @@ type SectionProps = {
   text: string;
 };
 
-function SectionMiddleParagraph({ text }: SectionProps) {
+export default function SectionMiddleParagraph({ text }: SectionProps) {
   return (
     <>
       <div className="section container-fluid d-flex align-items-center bg-cream">
@@ -12,6 +12,4 @@ function SectionMiddleParagraph({ text }: SectionProps) {
       </div>
     </>
   );
-}
-
-export default SectionMiddleParagraph;
+} 

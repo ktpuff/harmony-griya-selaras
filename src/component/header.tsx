@@ -3,7 +3,7 @@ import "./header.css";
 import { useIsMobile } from "../utilities/utility";
 import { COLORED_HGS_LOGO_PATH, WHITE_HGS_LOGO_PATH } from "../utilities/constants";
 
-function Header() {
+export default function Header() {
   const isMobile = useIsMobile();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false); // NEW
@@ -51,10 +51,10 @@ function Header() {
               <div className="row justify-content-between">
                 <div className="col-4">
                   <img
-                    className="header-logo"
+                    className="header-logo" 
                     width="60px"
                     src={WHITE_HGS_LOGO_PATH}
-                    alt="Logo"
+                    alt="header-logo"
                     onClick={() => setMenuOpen(false)}
                     aria-label="Close mobile navigation"
                   />
@@ -82,7 +82,7 @@ function Header() {
                       src={
                         scrolled ? COLORED_HGS_LOGO_PATH : WHITE_HGS_LOGO_PATH
                       }
-                      alt="Logo"
+                      alt="header-logo"
                     />
                   </a>
                 </li>
@@ -104,10 +104,10 @@ function Header() {
           <>
             <div className="col">
               <img
-                className="header-logo"
+                className="header-logo" 
                 width="60px"
                 src={scrolled ? COLORED_HGS_LOGO_PATH : WHITE_HGS_LOGO_PATH}
-                alt="Logo"
+                alt="header-logo"
                 onClick={() => setMenuOpen(false)}
                 aria-label="Toggle navigation"
               />
@@ -136,6 +136,4 @@ function Header() {
       </div>
     </nav>
   );
-}
-
-export default Header;
+} 

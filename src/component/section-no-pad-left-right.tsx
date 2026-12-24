@@ -7,7 +7,7 @@ type SectionProps = {
   bgColor: string;
 };
 
-function SectionNoPadLeftRight({
+export default function SectionNoPadLeftRight({
   imgPath,
   bgColor,
   title,
@@ -22,8 +22,7 @@ function SectionNoPadLeftRight({
               className="section-img"
               width="auto"
               src={imgPath}
-              alt="Logo"
-              aria-label="Close mobile navigation"
+              alt="Logo" 
             />
           </div>
           <div className={`col-12 col-md-6 p-4 ${bgColor}`}>
@@ -36,6 +35,4 @@ function SectionNoPadLeftRight({
       </div>
     </>
   );
-}
-
-export default SectionNoPadLeftRight;
+} 

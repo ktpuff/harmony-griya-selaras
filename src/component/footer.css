@@ -1,0 +1,41 @@
+@media (min-width: 576px) {
+.footer-logo {
+  width: 200px;
+  height: auto;
+}
+}
+
+@media (max-width: 576px) {
+.footer-logo {
+  width: 80px;
+  height: auto;
+}
+}
+
+.footer-heading {
+  font-size: clamp(20px, 30.71px + 1.19vw, 35px);
+  font-weight: 600;
+  font-family: var(--serif);
+  color: var(--dark-orange);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+.footer-link {
+  font-size: clamp(14px, 13.14px + 0.238vw, 16px);
+  font-family: var(--serif);
+  font-weight: 500;
+  color: var(--white);
+  text-decoration: underline;
+  text-decoration-color: transparent; /* hidden by default */
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+  transition: text-decoration-color 0.6s ease;
+}
+
+.footer-link:hover {
+  color: var(--white); /* stops Bootstrap changing the colour */
+  text-decoration-color: var(--white);
+}
+ 

@@ -11,7 +11,7 @@ import {
 } from "../utilities/constants";
 import { useIsMobile } from "../utilities/utility";
 
-function Carousel() {
+export default function Carousel() {
   const isMobile = useIsMobile();
   const ref = useRef<HTMLDivElement>(null);
 
@@ -88,6 +88,4 @@ function Carousel() {
       </button>
     </div>
   );
-}
-
-export default Carousel;
+} 

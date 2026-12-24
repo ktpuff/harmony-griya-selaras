@@ -1,7 +1,7 @@
 .section-img{
   display: block;
   height: clamp(400px, 60vw, 550px);
-  width: auto;
+  width: clamp(700px, 70vw, 850px);
   max-width: 100%;  
   object-fit: cover;        /* fill the box and crop, without stretching */
   object-position: center;  /* which part stays visible */
@@ -14,11 +14,11 @@
     inset: 0;
     height: 100%;
   }
-}
-
-.paragraph-wrap{ 
-margin:
-  clamp(48px, 10vw, 150px)   /* top */
-  clamp(32px, 8vw, 60px)   /* left and right */ 
-  20px
 } 
+
+.paragraph-wrap {
+  margin-top: clamp(48px, 10vw, 100px);
+  margin-bottom: clamp(32px, 8vw, 60px);
+  margin-left: clamp(32px, 8vw, 60px);
+  margin-right: clamp(32px, 8vw, 60px);
+}
