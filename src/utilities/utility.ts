@@ -1,5 +1,6 @@
 
 import { useState, useEffect } from 'react';
+import { useLocation } from 'react-router';
 
 // To check the current window size
 // useMediaQuery takes a CSS media query string and returns true or false depending on whether the screen currently matches it. 
@@ -24,4 +25,14 @@ export function useMediaQuery(query: string) {
 
 export function useIsMobile() {
   return useMediaQuery('(max-width: 575.98px)');
+}
+
+export default function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [pathname]);
+
+  return null; // it shows nothing on screen
 }

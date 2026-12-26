@@ -12,7 +12,7 @@ import {
 } from "../utilities/constants";
 
 const photos = [
-  { src: HAREWOOD_HOUSE_IMG_1_PATH, title: "Harewood House, Jakarta Selatan" },
+  { src: HAREWOOD_HOUSE_IMG_1_PATH, title: "Harewood House, Jakarta Selatan", path: "Harewood House, Jakarta Selatan" },
   { src: GRAHA_WS_KEBON_JERUK_IMG_1_PATH, title: "Graha WS Director Office Kebon Jeruk" },
   { src: OFFICE_DISTRICT_8_SENOPATI_IMG_2_PATH, title: "Office District 8 Senopati" },
   { src: CAPITOL_SUITES_KWITANG_IMG_3_PATH, title: "Capitol Suites Apartment Kwitang" },

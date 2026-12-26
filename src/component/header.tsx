@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import "./header.css";
 import { useIsMobile } from "../utilities/utility";
 import { COLORED_HGS_LOGO_PATH, WHITE_HGS_LOGO_PATH } from "../utilities/constants";
+import { Link } from "react-router";
 
 export default function Header() {
   const isMobile = useIsMobile();
@@ -76,7 +77,7 @@ export default function Header() {
               </li>
               {!isMobile && (
                 <li className="nav-item nav-logo">
-                  <a className="m-0" href="#">
+                  <Link className="m-0" to="/">
                     <img
                       className="header-logo w-100"
                       src={
@@ -84,7 +85,7 @@ export default function Header() {
                       }
                       alt="header-logo"
                     />
-                  </a>
+                  </Link>
                 </li>
               )}
               <li className="nav-item header-item">
@@ -92,10 +93,8 @@ export default function Header() {
                   CONTACT
                 </a>
               </li>
-              <li className="nav-item header-item">
-                <a className="nav-link mt-2" href="#">
-                  ABOUT
-                </a>
+              <li className="nav-item header-item"> 
+                <Link className="nav-link mt-2" to="/about">ABOUT</Link>
               </li>
             </ul>
           </div>

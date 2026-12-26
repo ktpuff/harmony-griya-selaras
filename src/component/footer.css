@@ -39,3 +39,10 @@
   text-decoration-color: var(--white);
 }
  
+.bi-instagram:hover {
+  color: var(--orange);  
+}
+
+.bi-whatsapp:hover {
+  color: var(--orange);  
+}
