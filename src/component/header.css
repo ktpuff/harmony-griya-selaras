@@ -88,6 +88,8 @@
     text-underline-offset: 6px; 
   } 
 
+}
+
 /* Full-screen overlay on mobile only */
 @media (max-width: 575.98px) {
   .navbar-header .navbar-collapse {
@@ -199,5 +201,4 @@
   .burger.navbar-scrolled {
     color: var(--dark-green);
   }
-}
-}
+} 
