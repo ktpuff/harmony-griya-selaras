@@ -7,6 +7,13 @@ export const EMAIL = "edisaputras1982@gmail.com"
 export const NO_HANDPHONE = "+62 877-8901-1168"
 export const ADDRESS = "Jl Sisingamangaraja no. 11A \n Kel. Gunung, Kec. Kebayoran lama, \nJakarta selatan, Jakarta"
 
+//path
+export const SERVICES_PATH ="/services"
+export const PROJECTS_PATH ="/projects"
+export const CONTACT_PATH ="/contact"
+export const ABOUT_PATH ="/about" 
+export const ABOUT ="about"
+
 //links
 export const INSTAGRAM_LINK ="https://www.instagram.com/hgs.interior_sipil/"
 export const WHATSAPP_LINK ="https://wa.me/087789011168"

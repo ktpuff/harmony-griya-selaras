@@ -4,6 +4,7 @@ import HomePage from "./homepage.tsx";
 import Header from "./component/header.tsx";
 import Footer from "./component/footer.tsx";
 import ScrollToTop from "./utilities/utility.ts";
+import { ABOUT } from "./utilities/constants.ts";
 
 function HomeLayout() {
   return (
@@ -35,7 +36,7 @@ function App() {
         </Route>
 
         <Route element={<DefaultLayout />}> 
-          <Route path="about" element={<About />} />
+          <Route path={ABOUT} element={<About />} />
         </Route>
       </Routes>
     </>

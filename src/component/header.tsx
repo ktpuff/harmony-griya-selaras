@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import "./header.css";
 import { useIsMobile } from "../utilities/utility";
-import { COLORED_HGS_LOGO_PATH, WHITE_HGS_LOGO_PATH } from "../utilities/constants";
-import { Link } from "react-router";
+import { ABOUT_PATH, COLORED_HGS_LOGO_PATH, CONTACT_PATH, PROJECTS_PATH, SERVICES_PATH, WHITE_HGS_LOGO_PATH } from "../utilities/constants";
+import { Link, NavLink } from "react-router";
 
 export default function Header({ scrolledDisabled = true }) {
   const isMobile = useIsMobile();
@@ -66,14 +66,14 @@ export default function Header({ scrolledDisabled = true }) {
           <div className="menu-wrap">
             <ul className="navbar-nav" onClick={() => setMenuOpen(false)}>
               <li className="nav-item header-item">
-                <a className="nav-link active mt-2" href="#">
+                <NavLink className="nav-link mt-2" to={SERVICES_PATH}>
                   SERVICES
-                </a>
+                </NavLink>
               </li>
               <li className="nav-item header-item">
-                <a className="nav-link mt-2" href="#">
+                <NavLink className="nav-link mt-2" to={PROJECTS_PATH}>
                   PROJECTS
-                </a>
+                </NavLink>
               </li>
               {!isMobile && (
                 <li className="nav-item nav-logo">
@@ -89,12 +89,12 @@ export default function Header({ scrolledDisabled = true }) {
                 </li>
               )}
               <li className="nav-item header-item">
-                <a className="nav-link mt-2" href="#">
+                <NavLink className="nav-link mt-2" to={CONTACT_PATH}>
                   CONTACT
-                </a>
+                </NavLink>
               </li>
               <li className="nav-item header-item"> 
-                <Link className="nav-link mt-2" to="/about">ABOUT</Link>
+                <NavLink className="nav-link mt-2" to={ABOUT_PATH}>ABOUT</NavLink>
               </li>
             </ul>
           </div>
