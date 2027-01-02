@@ -4,7 +4,7 @@ import { useIsMobile } from "../utilities/utility";
 import { COLORED_HGS_LOGO_PATH, WHITE_HGS_LOGO_PATH } from "../utilities/constants";
 import { Link } from "react-router";
 
-export default function Header() {
+export default function Header({ scrolledDisabled = true }) {
   const isMobile = useIsMobile();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false); // NEW
@@ -39,7 +39,7 @@ export default function Header() {
   return (
     <nav
       className={`navbar-header navbar fixed-top navbar-expand-sm ${
-        scrolled ? "navbar-scrolled" : ""
+        scrolled || scrolledDisabled ? "navbar-scrolled" : ""
       }`}
     >
       <div className="container-fluid">
@@ -79,9 +79,9 @@ export default function Header() {
                 <li className="nav-item nav-logo">
                   <Link className="m-0" to="/">
                     <img
-                      className="header-logo w-100"
+                      className={`w-100 ${scrolledDisabled ? "header-logo" : "header-logo-responsive" }`}
                       src={
-                        scrolled ? COLORED_HGS_LOGO_PATH : WHITE_HGS_LOGO_PATH
+                        scrolled || scrolledDisabled ? COLORED_HGS_LOGO_PATH : WHITE_HGS_LOGO_PATH
                       }
                       alt="header-logo"
                     />

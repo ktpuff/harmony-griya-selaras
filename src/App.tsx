@@ -8,7 +8,7 @@ import ScrollToTop from "./utilities/utility.ts";
 function HomeLayout() {
   return (
     <>
-      <Header />
+      <Header scrolledDisabled = {false} />
       <Outlet /> {/* the current page */}
       <Footer />
     </>
@@ -25,17 +25,20 @@ function DefaultLayout() {
   );
 }
 
-
 function App() {
   return (
     <>
-    <ScrollToTop />
-    <Routes>
-      <Route element={<HomeLayout />}>
-        <Route path="/" element={<HomePage />} />
-        <Route path="about" element={<About />} />
-      </Route>
-    </Routes></>
+      <ScrollToTop />
+      <Routes>
+        <Route element={<HomeLayout />}>
+          <Route path="/" element={<HomePage />} /> 
+        </Route>
+
+        <Route element={<DefaultLayout />}> 
+          <Route path="about" element={<About />} />
+        </Route>
+      </Routes>
+    </>
   );
 }
 
