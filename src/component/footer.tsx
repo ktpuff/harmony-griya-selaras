@@ -1,8 +1,12 @@
+import { NavLink } from "react-router";
 import {
+  ABOUT_PATH,
   ADDRESS,
   EMAIL,
   INSTAGRAM_LINK,
   NO_HANDPHONE,
+  PROJECTS_PATH,
+  SERVICES_PATH,
   WHATSAPP_LINK,
   WHITE_HGS_LOGO_PATH,
 } from "../utilities/constants";
@@ -27,19 +31,19 @@ export default function Footer() {
         <div className="col-12 col-md-3 py-4 px-5 d-flex align-items-center">
           <ul className="list-unstyled text-right w-100 mb-0">
             <li className="nav-item py-3">
-              <a className="footer-link active" href="#">
+              <NavLink className="footer-link active"to={SERVICES_PATH}>
                 SERVICES
-              </a>
+              </NavLink>
             </li>
             <li className="nav-item py-3">
-              <a className="footer-link" href="#">
+              <NavLink className="footer-link" to={PROJECTS_PATH}>
                 PROJECTS
-              </a>
+              </NavLink>
             </li>
             <li className="nav-item py-3">
-              <a className="footer-link" href="#">
+              <NavLink className="footer-link" to={ABOUT_PATH}>
                 ABOUT
-              </a>
+              </NavLink>
             </li>
           </ul>
         </div>
